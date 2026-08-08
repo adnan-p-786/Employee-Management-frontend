@@ -5,14 +5,22 @@ import { MdDeleteOutline } from "react-icons/md";
 
 
 function Department() {
-    const columns: TableColumnsType<any> = [
+  const columns: TableColumnsType<any> = [
     {
-      title: 'Name',
-      dataIndex: 'name',
+      title: 'Date of Joining',
+      dataIndex: 'createdAt',
     },
     {
-      title: 'Employee Code',
-      dataIndex: 'employee_code',
+      title: 'Department Name',
+      dataIndex: 'department_name',
+    },
+    {
+      title: 'Department Code',
+      dataIndex: 'code',
+    },
+    {
+      title: 'Description',
+      dataIndex: 'description',
     },
     {
       title: 'Status',
@@ -40,7 +48,7 @@ function Department() {
   return (
     <div className="p-2 sm:p-4 w-full">
       <Divider>Department Record</Divider>
-      <div className="flex flex-col sm:flex-row sm:justify-between gap-3 mx-3 my-4"> 
+      <div className="flex flex-col sm:flex-row sm:justify-between gap-3 mx-3 my-4">
 
         {/* <Button type='primary' className="w-full sm:w-auto" onClick={() => setAddModal(true)}>Add</Button> */}
 
