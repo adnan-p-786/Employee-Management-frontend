@@ -1,9 +1,15 @@
 import { apiCLient } from "../Api"
 
 
-export const getDepartments = ()=>{
-    return apiCLient.get('/api/departments/get')
-}
+// 
+
+export const getDepartments = async () => {
+  const response = await apiCLient.get("/api/departments/get");
+
+  console.log("API Response:", response.data);
+
+  return response.data;
+};
 
 export const postDepartments =(data:any)=>{
     return apiCLient.post('/api/departments/create',data)
