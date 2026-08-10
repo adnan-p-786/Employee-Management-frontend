@@ -1,8 +1,6 @@
 import { apiCLient } from "../Api"
 
 
-// 
-
 export const getDepartments = async () => {
   const response = await apiCLient.get("/api/departments/get");
 
