@@ -113,10 +113,10 @@ function Department() {
     setEditModal(true);
 
     editForm.setFieldsValue({
-      name: record.name,
-      email: record.email,
-      phone_number: record.phone_number,
-      address: record.address
+      department_name: record.department_name,
+      description: record.description,
+      code: record.code,
+      status: record.status
     });
   };
 
@@ -214,7 +214,7 @@ function Department() {
               <Input placeholder='Department Code' />
             </Form.Item>
 
-            <Form.Item name={'status'} label="Status" valuePropName="checked">
+            <Form.Item name={'status'} label="Status" valuePropName="checked" initialValue={false}>
               <Switch />
             </Form.Item>
 
